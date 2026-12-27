@@ -6,9 +6,16 @@ disagree, the guide wins: update this page.
 
 ## What this repository is
 
-A workshop for Crewdeck Crew themes: animated 3D characters that act out what AI coding agents are doing. One folder per
-theme under `themes/`. Crewdeck can't install a theme from inside this repository: each finished theme is published to its
-own public repository, `crewdeck-theme-<name>`, with the theme's files at its top level (README.md → "Publish a theme").
+The collection of Crewdeck Crew themes: animated 3D characters that act out what AI coding agents are doing. Crewdeck
+can't install a theme from inside this repository, so **every theme is its own public repository**,
+`crewdeck-theme-<name>`, with its files at the top level, and sits here as a **git submodule** at `themes/<name>`, pinned
+to one commit. This repository holds only the guide, the template, the table in README.md and those pointers.
+
+- A theme is changed in its own repository (in `themes/<name>`: `git switch main` first, a submodule starts detached),
+  committed and pushed there; then this repository commits the new pointer (`git add themes/<name>`). Both steps, or the
+  collection points at an old version.
+- Never put a theme's files directly in this repository: README.md → "Publish a new theme" turns a folder into a repository
+  and a submodule.
 
 ## Hard rules
 
@@ -86,7 +93,8 @@ Keep the table in README.md up to date (theme, folder, status, published address
 ## How the five current themes are built
 
 `bytebots`, `cat-cafe`, `cosmic-mission`, `dungeon-guild` and `office-buddies` share one generator: their `source/build.cjs`
-are the same script except for the last line (which characters and colours). Change the shared part in all five. Each
+are the same script except for the last line (which characters and colours). Each is in its own repository now: change
+the shared part in all five, rebuild, check, commit and push each, then commit the five new pointers here in one commit. Each
 base animation (`Think`) has variants `Think2`–`Think5`: the same pose with another rhythm and length, plus 2 a double
 bounce, 3 looking around, 4 a hop, 5 a sway; a variant of a fall lands on the other side. `theme.json` must list every
 animation the script makes, because the script reads its animation names from there. After a change: run

@@ -1,0 +1,15 @@
+[submodule "themes/bytebots"]
+	path = themes/bytebots
+	url = https://github.com/basyrun/crewdeck-theme-bytebots
+[submodule "themes/cat-cafe"]
+	path = themes/cat-cafe
+	url = https://github.com/basyrun/crewdeck-theme-cat-cafe
+[submodule "themes/cosmic-mission"]
+	path = themes/cosmic-mission
+	url = https://github.com/basyrun/crewdeck-theme-cosmic-mission
+[submodule "themes/dungeon-guild"]
+	path = themes/dungeon-guild
+	url = https://github.com/basyrun/crewdeck-theme-dungeon-guild
+[submodule "themes/office-buddies"]
+	path = themes/office-buddies
+	url = https://github.com/basyrun/crewdeck-theme-office-buddies
