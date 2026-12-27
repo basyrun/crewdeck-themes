@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "name": "Theme Name",
+  "author": "basyrun",
+  "licence": "MIT",
+  "description": "One sentence: who the character is, and who the subagents are.",
+  "captain": "captain.glb",
+  "helper": "helper.glb",
+  "animations": {
+    "idle": ["Idle"],
+    "thinking": ["Think"],
+    "running_tool": ["Work"],
+    "waiting_subagent": ["Wait"],
+    "needs_approval": ["Wave"],
+    "your_turn": ["Done"],
+    "failed": ["Fail"],
+    "unresponsive": ["Doze"],
+    "ended": ["Rest"]
+  },
+  "helperAnimations": {
+    "thinking": ["Think"],
+    "planning": ["Plan"],
+    "typing": ["Type"],
+    "hammering": ["Hammer"],
+    "searching": ["Search"],
+    "needs_approval": ["Wave"],
+    "completed": ["Done"],
+    "failed": ["Fail"],
+    "stopped": ["Rest"]
+  },
+  "once": ["Fail", "Rest"],
+  "style": "cartoon"
+}

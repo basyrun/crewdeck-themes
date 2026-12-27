@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+# crew-theme-pictures.mjs output, if written here
+pictures/
