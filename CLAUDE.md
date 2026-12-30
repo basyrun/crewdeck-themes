@@ -88,7 +88,7 @@ For each animation, look at its row of pictures and say in one sentence what hap
 the movement bigger or simpler. Still pictures don't show everything, so the person watches it in Crewdeck too (robot
 button → **From a folder…** → **Show as**).
 
-Keep the table in README.md up to date (theme, status, published address). No link to `themes/<name>`: on GitHub a submodule's folder is not found.
+Keep the table in README.md up to date: the preview (`preview.png` of the theme's repository), the name linked to its repository with the address below it, the description from `theme.json`, and the status. No link to `themes/<name>`: on GitHub a submodule's folder is not found.
 
 ## How the five current themes are built
 
