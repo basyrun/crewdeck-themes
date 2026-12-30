@@ -101,6 +101,14 @@ animation the script makes, because the script reads its animation names from th
 `node source/build.cjs` in each theme, then both checks. `source/list.webp` is the 600 × 400 picture for Crewdeck's list
 (at most 60 KB), made from `preview.png` with `cwebp`.
 
+## How the Hero HQ themes are built
+
+`dune-patrol`, `pulse-relay`, `reef-guard`, `star-weavers` and `sunforge` share a second generator: their
+`source/build.cjs` are the same except for the palette (first line) and the last line (character number 0 to 4 and the
+names). Its animation loop and variants (`Think2`–`Think5` and so on, the tables `waves` and `lengths`) are copied from
+the first generator, so a change to the movement goes in both. Same steps after a change: `node source/build.cjs` in each,
+both checks, `source/list.webp` from `preview.png` with `cwebp` when the look changes.
+
 ## Examples to learn from
 
 Full source in their `source/` folders (three.js, no 3D program):

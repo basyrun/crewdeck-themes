@@ -13,3 +13,18 @@
 [submodule "themes/office-buddies"]
 	path = themes/office-buddies
 	url = https://github.com/basyrun/crewdeck-theme-office-buddies
+[submodule "themes/dune-patrol"]
+	path = themes/dune-patrol
+	url = https://github.com/basyrun/crewdeck-theme-dune-patrol
+[submodule "themes/pulse-relay"]
+	path = themes/pulse-relay
+	url = https://github.com/basyrun/crewdeck-theme-pulse-relay
+[submodule "themes/reef-guard"]
+	path = themes/reef-guard
+	url = https://github.com/basyrun/crewdeck-theme-reef-guard
+[submodule "themes/star-weavers"]
+	path = themes/star-weavers
+	url = https://github.com/basyrun/crewdeck-theme-star-weavers
+[submodule "themes/sunforge"]
+	path = themes/sunforge
+	url = https://github.com/basyrun/crewdeck-theme-sunforge
