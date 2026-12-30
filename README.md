@@ -40,18 +40,18 @@ crewdeck-themes/
 
 ## Themes
 
-| Theme | Folder | Status | Published as |
-|---|---|---|---|
-| ByteBots | [themes/bytebots](themes/bytebots) | published | [basyrun/crewdeck-theme-bytebots](https://github.com/basyrun/crewdeck-theme-bytebots) |
-| Cat Café | [themes/cat-cafe](themes/cat-cafe) | published | [basyrun/crewdeck-theme-cat-cafe](https://github.com/basyrun/crewdeck-theme-cat-cafe) |
-| Cosmic Mission | [themes/cosmic-mission](themes/cosmic-mission) | published | [basyrun/crewdeck-theme-cosmic-mission](https://github.com/basyrun/crewdeck-theme-cosmic-mission) |
-| Dune Patrol | [themes/dune-patrol](themes/dune-patrol) | published | [basyrun/crewdeck-theme-dune-patrol](https://github.com/basyrun/crewdeck-theme-dune-patrol) |
-| Dungeon Guild | [themes/dungeon-guild](themes/dungeon-guild) | published | [basyrun/crewdeck-theme-dungeon-guild](https://github.com/basyrun/crewdeck-theme-dungeon-guild) |
-| Office Buddies | [themes/office-buddies](themes/office-buddies) | published | [basyrun/crewdeck-theme-office-buddies](https://github.com/basyrun/crewdeck-theme-office-buddies) |
-| Pulse Relay | [themes/pulse-relay](themes/pulse-relay) | published | [basyrun/crewdeck-theme-pulse-relay](https://github.com/basyrun/crewdeck-theme-pulse-relay) |
-| Reef Guard | [themes/reef-guard](themes/reef-guard) | published | [basyrun/crewdeck-theme-reef-guard](https://github.com/basyrun/crewdeck-theme-reef-guard) |
-| Star Weavers | [themes/star-weavers](themes/star-weavers) | published | [basyrun/crewdeck-theme-star-weavers](https://github.com/basyrun/crewdeck-theme-star-weavers) |
-| Sunforge | [themes/sunforge](themes/sunforge) | published | [basyrun/crewdeck-theme-sunforge](https://github.com/basyrun/crewdeck-theme-sunforge) |
+| Theme | Status | Published as |
+|---|---|---|
+| ByteBots | published | [basyrun/crewdeck-theme-bytebots](https://github.com/basyrun/crewdeck-theme-bytebots) |
+| Cat Café | published | [basyrun/crewdeck-theme-cat-cafe](https://github.com/basyrun/crewdeck-theme-cat-cafe) |
+| Cosmic Mission | published | [basyrun/crewdeck-theme-cosmic-mission](https://github.com/basyrun/crewdeck-theme-cosmic-mission) |
+| Dune Patrol | published | [basyrun/crewdeck-theme-dune-patrol](https://github.com/basyrun/crewdeck-theme-dune-patrol) |
+| Dungeon Guild | published | [basyrun/crewdeck-theme-dungeon-guild](https://github.com/basyrun/crewdeck-theme-dungeon-guild) |
+| Office Buddies | published | [basyrun/crewdeck-theme-office-buddies](https://github.com/basyrun/crewdeck-theme-office-buddies) |
+| Pulse Relay | published | [basyrun/crewdeck-theme-pulse-relay](https://github.com/basyrun/crewdeck-theme-pulse-relay) |
+| Reef Guard | published | [basyrun/crewdeck-theme-reef-guard](https://github.com/basyrun/crewdeck-theme-reef-guard) |
+| Star Weavers | published | [basyrun/crewdeck-theme-star-weavers](https://github.com/basyrun/crewdeck-theme-star-weavers) |
+| Sunforge | published | [basyrun/crewdeck-theme-sunforge](https://github.com/basyrun/crewdeck-theme-sunforge) |
 
 Status values: `idea` → `modelling` → `animating` → `checked` → `published` → `in list` (in Crewdeck's `crew-themes.json`).
 `checked` = Crewdeck's `crew-theme.mjs` says it is a good Crew theme and `crew-theme-pictures.mjs` finds no jumps; it still needs a look in Crewdeck itself (**From a folder…** → **Show as**).
